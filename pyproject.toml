@@ -1,0 +1,11 @@
+[project]
+name = "proyecto-bigdata-segmentacion"
+version = "0.1.0"
+description = "Segmentacion de usuarios mediante datos wearable y Food.com"
+requires-python = ">=3.13,<3.14"
+
+dependencies = [
+    "duckdb==1.3.2",
+    "pandas==2.2.3",
+    "pyarrow==23.0.1"
+]
